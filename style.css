@@ -1,0 +1,75 @@
+body
+{
+    background-image: url("Assets/fond1.jpg");
+    background-size: cover;
+    font-style: italic;
+    columns: 3 33%;
+    text-align: center;
+}
+h1
+{
+    color: rgb(19, 60, 51);
+    text-align: center;
+}
+
+.imgs_menu
+{
+    max-width: 25%;
+    max-height:25%;
+}
+.texte
+{
+    text-align:center;
+    text-decoration:wavy;
+    font-size: xx-large;
+}
+.div1 
+{
+    margin: 20px;
+    text-align: center;
+}
+.bouton_accueil
+{
+    max-width: 5%;
+    max-height:5%;
+}
+.img_tribus
+{
+    max-width: 15%;
+    max-height: 15%;
+}
+.btn
+{
+    text-align: left;    
+}
+.goron_page
+{
+    background-image: url("Assets/fond_gorons.webp");
+    background-size: cover;
+}
+.gerudo_page
+{
+    background-image: url("Assets/fond_gerudo.jpg");
+    background-size: cover;
+}
+.piafs_page
+{
+    background-image: url("Assets/fond_piafs.webp");
+    background-size:cover;
+}
+.zoras_page
+{
+    color: rgb(173, 234, 221);
+    background-image: url("Assets/fond_zoras.png");
+    background-size: cover;
+}
+.Hyliens_page
+{
+    background-image: url("Assets/Hyrule_castle.avif");
+    background-size: cover;
+}
+.bouton_jeu
+{
+    max-width: 10%;
+    max-height: 10%;
+}
